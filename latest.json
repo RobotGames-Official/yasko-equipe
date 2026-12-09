@@ -1,0 +1,13 @@
+{
+  "version": "1.1.1",
+  "sha512": "AFxAJb2kEW+N8xVtShLO15RyXCzsUeni5SQzqgyJSyoQPbCIqjSNclqcLLVarwadVINq7UKLjUF5KLF1yhZung==",
+  "size": 96413030,
+  "parts": [
+    "v/1.1.1/part-00",
+    "v/1.1.1/part-01",
+    "v/1.1.1/part-02",
+    "v/1.1.1/part-03",
+    "v/1.1.1/part-04"
+  ],
+  "notes": "Mises à jour automatiques via GitHub."
+}
