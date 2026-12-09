@@ -1,13 +1,13 @@
 {
-  "version": "1.1.1",
-  "sha512": "AFxAJb2kEW+N8xVtShLO15RyXCzsUeni5SQzqgyJSyoQPbCIqjSNclqcLLVarwadVINq7UKLjUF5KLF1yhZung==",
-  "size": 96413030,
+  "version": "1.2.0",
+  "sha512": "uqq1kh23/sWoWqVFBCVw/oo51PTtUuG7iMOTLMP46Tt7Iv/KlVaTcinWpSFpFnMD3zlE0DQ6a+wr46R7/rw/UA==",
+  "size": 84020415,
   "parts": [
-    "v/1.1.1/part-00",
-    "v/1.1.1/part-01",
-    "v/1.1.1/part-02",
-    "v/1.1.1/part-03",
-    "v/1.1.1/part-04"
+    "v/1.2.0/part-00",
+    "v/1.2.0/part-01",
+    "v/1.2.0/part-02",
+    "v/1.2.0/part-03",
+    "v/1.2.0/part-04"
   ],
-  "notes": "Mises à jour automatiques via GitHub."
+  "notes": "XCore 1.2.0 : nouveau nom, documents avec dossiers colorés et éditeur simplifié, liste des membres dans les salons, séparateur nouveaux messages, saut vers la réponse, sélecteur d'emoji, salaires simplifiés, chargement noir et blanc, liaison Roblox retirée."
 }
