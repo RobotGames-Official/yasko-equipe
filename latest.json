@@ -1,13 +1,13 @@
 {
-  "version": "1.2.1",
-  "sha512": "W8HKbtEfJqXkqGnRR98C8YXMgvxKrN1d23IuRdOqJqmt8ubvga01xUmHehIvZWDjzXXj3SBEjG/6FHwA5enp/g==",
-  "size": 84019298,
+  "version": "1.3.0",
+  "sha512": "nEzbfxxLK8FPCYqxhxiysPGMegOZoFq9x8p75W0XxANQqNfKt1393YL3BeMgI0wF3YQqjQV8HRKDfFNLizL/2w==",
+  "size": 84028258,
   "parts": [
-    "v/1.2.1/part-00",
-    "v/1.2.1/part-01",
-    "v/1.2.1/part-02",
-    "v/1.2.1/part-03",
-    "v/1.2.1/part-04"
+    "v/1.3.0/part-00",
+    "v/1.3.0/part-01",
+    "v/1.3.0/part-02",
+    "v/1.3.0/part-03",
+    "v/1.3.0/part-04"
   ],
-  "notes": "XCore 1.2.1 : écran de lancement épuré (sans ombre ni sous-titre)."
+  "notes": "XCore 1.3.0 : système de modération (dossiers avec code, code d'accès personnel), rôle Propriétaire automatique, boutons de mise en forme dans le chat, statut et bio retirés, sécurité renforcée (logs, webhooks, rôles)."
 }
